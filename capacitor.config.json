@@ -1,0 +1,6 @@
+{
+  "appId": "com.classbridge.peer",
+  "appName": "ClassBridge",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
